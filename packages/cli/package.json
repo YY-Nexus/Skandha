@@ -48,7 +48,7 @@
     "@skandha/types": "^3.0.3",
     "find-up": "5.0.0",
     "got": "12.5.3",
-    "js-yaml": "4.1.0",
+    "js-yaml": "4.1.1",
     "yargs": "17.6.2"
   },
   "devDependencies": {
